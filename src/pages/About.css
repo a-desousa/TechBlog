@@ -1,0 +1,94 @@
+.about {
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+.about h1 {
+  font-size: 2.5rem;
+  margin-bottom: 2rem;
+  color: #fafafa;
+}
+
+.about-content {
+  background: #18181b;
+  padding: 2.5rem;
+  border-radius: 12px;
+  border: 1px solid #27272a;
+}
+
+.intro {
+  margin-bottom: 2rem;
+  padding-bottom: 2rem;
+  border-bottom: 1px solid #27272a;
+  text-align: justify;
+  text-justify: inter-word;
+}
+
+.intro p {
+  font-size: 1.1rem;
+  line-height: 1.7;
+  color: #d4d4d8;
+}
+
+.section {
+  margin-bottom: 2rem;
+}
+
+.section h2 {
+  font-size: 1.5rem;
+  margin-bottom: 1rem;
+  color: #fafafa;
+}
+
+.section p {
+  line-height: 1.7;
+  color: #d4d4d8;
+  margin-bottom: 1rem;
+}
+
+.section ul {
+  list-style: disc inside;
+  padding: 0;
+}
+
+.section li {
+  padding: 0.5rem 0;
+  color: #d4d4d8;
+  line-height: 1.6;
+}
+
+.section li strong {
+  color: #3b82f6;
+}
+
+.contact-links {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+  margin-top: 1rem;
+}
+
+.contact-link {
+  padding: 0.7rem 1.5rem;
+  background: #3b82f6;
+  color: white;
+  text-decoration: none;
+  border-radius: 8px;
+  font-weight: 600;
+  transition: all 0.2s;
+}
+
+.contact-link:hover {
+  background: #2563eb;
+  transform: translateY(-2px);
+}
+
+@media (max-width: 768px) {
+  .about h1 {
+    font-size: 2rem;
+  }
+  
+  .about-content {
+    padding: 1.5rem;
+  }
+}
