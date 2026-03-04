@@ -45,12 +45,12 @@ function Home() {
             </p>
           </Link> */}
           
-          <Link to="/blog/usestate-and-useeffect" className="post-card">
+          <Link to="/blog/usestate" className="post-card">
             <div className="post-tags-home">
               <span className="tag">React</span>
               <span className="tag">JavaScript</span>
             </div>
-            <h3>React Hooks Part 1: useState and useEffect</h3>
+            <h3>React Hooks Part 1: useState</h3>
             <p className="post-date">February 2025</p>
             <p className="post-excerpt">
               Learn the two most essential React hooks with practical examples...

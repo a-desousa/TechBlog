@@ -18,10 +18,10 @@ const blogPosts = [
   // //   tags: ['React', 'JavaScript', 'Web Development']
   // // },
   {
-    slug: 'usestate-and-useeffect',
-    title: 'React Hooks Part 1: useState and useEffect',
+    slug: 'usestate',
+    title: 'React Hooks Part 1: useState',
     date: 'February 2025',
-    excerpt: 'Learn the two most essential React hooks - useState for managing component state and useEffect for handling side effects. Complete with practical examples and common patterns.',
+    excerpt: 'Learn about useState and how to manage managing component state.',
     tags: ['React', 'JavaScript', 'Web Development']
   }
 ]
